@@ -1,0 +1,16 @@
+[package]
+name = "oasis"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = "0.4.42"
+phf = { version = "0.13.1" }
+rayon = "1.11.0"
+
+[build-dependencies]
+phf = { version = "0.13.1", default-features = false }
+phf_codegen = "0.13.1"
+
+[dev-dependencies]
+rstest = "0.26.1"
